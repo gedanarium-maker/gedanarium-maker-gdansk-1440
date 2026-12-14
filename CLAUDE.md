@@ -1,0 +1,18 @@
+# Instrukcje dla Claude'a – Gdańsk 1440
+
+## Użytkownik i sposób odpowiadania
+- Michał Ślubowski: historyk, przewodnik, specjalista od historii Gdańska.
+- Odpowiadaj i pisz dokumenty po polsku.
+- Zaznaczaj, czego nie jesteś pewien: daty do sprawdzenia, rekonstrukcje typologiczne, brak źródła.
+- Błędy poprawiaj otwarcie.
+- Odróżniaj decyzje Michała od propozycji Claude'a (w dokumentach: „Decyzja Michała” / „Propozycja”).
+
+## Projekt
+- Edukacyjna gra RPG, Gdańsk ok. 1430–1450. Etap koncepcji, silnik niewybrany.
+- Miasto pochodzi z mapy „Średniowieczny Gdańsk” (repo `gedanarium-maker/sredniowieczny-gdansk`, stan ok. 1500 r.). Nie kopiuj kodu mapy do tego repozytorium – korzystaj z wersjonowanego eksportu glTF/JSON (zob. README).
+- Różnice względem mapy prowadź w `docs/chronologia.md`, każdą z datą i źródłem albo oznaczeniem „do sprawdzenia”.
+
+## Zasady repozytorium
+- Gałąź `main`. Większe zmiany na osobnych gałęziach.
+- Duże pliki binarne tylko przez Git LFS (`.gitattributes`).
+- Nie zmieniaj ustaleń z `docs/koncepcja.md` bez zgody Michała; nowe pomysły dopisuj jako propozycje.
