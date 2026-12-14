@@ -21,3 +21,8 @@
 # Tekst
 *.md text eol=lf
 *.json text eol=lf
+
+# Wzory i zrzuty w dokumentacji – zwykły Git (małe pliki; wysyłka LFS z chmury Claude'a nie działa)
+docs/** -filter -diff -merge text=auto
+docs/**/*.png -text
+docs/**/*.jpg -text

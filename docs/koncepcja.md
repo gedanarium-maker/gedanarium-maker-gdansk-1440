@@ -9,17 +9,23 @@ Stan na 14 grudnia 2026.
 - Podstawą ma być wiernie odtworzony Gdańsk: współczesna geometria (np. długości i przebieg ulic) jako szkielet, budynki stylizowane na średniowieczne.
 - Gracz ma móc sprawdzić, co jest dziś w danym miejscu.
 
+## Widok i obszar gry (decyzja Michała, 14 XII 2026)
+
+- **Stały widok izometryczny, jak w dioramie mapy** „Średniowieczny Gdańsk” (kamera ortograficzna, styl ilustracyjny z mapy). Zastępuje wcześniejsze pomysły (pixel-art, widok pierwszoosobowy).
+- **Obszar: tylko fragment nabrzeża Motławy wokół Żurawia** – pierzeja Długiego Pobrzeża z bramami wodnymi, nabrzeże z pomostami, kawałek rzeki i Wyspy Spichrzów, kwartały w głąb miasta. Wzór: zrzut ekranu od Michała z 14 XII 2026.
+- Do ustalenia: dokładne granice fragmentu (w układzie modelu mapy), czy kamera ma się przesuwać w obrębie fragmentu, czy obraz jest całkiem nieruchomy, oraz czy dopuszczamy obrót co 90°.
+
 ## Do decyzji
 
-### Styl i widok
-W rozmowach padły dwie różne wizje – trzeba wybrać jedną:
-
-- **pixel-art** (widok z góry lub izometryczny), albo
-- **widok pierwszoosobowy**, uproszczona grafika 3D „w stylu Valheima”.
-
-Od tego zależy wybór silnika i to, jak korzystamy z mapy 3D.
+### Rok akcji a Żuraw
+Żuraw jest w środku obszaru gry, a spłonął w 1442 r. (odbudowa 1442–1444 – [do sprawdzenia]). Możliwości:
+- akcja po 1444 r. – Żuraw jak na mapie;
+- akcja przed 1442 r. – trzeba zrekonstruować starszy dźwig;
+- pożar w 1442 r. jako wydarzenie w fabule (propozycja).
 
 ### Silnik
+Przy stałym widoku izometrycznym i małym fragmencie miasta najbliżej jest do three.js (diorama już tak działa) albo Godota 4 z kamerą ortograficzną; Unreal traci przewagę (propozycja Claude'a, 14 XII 2026).
+
 Propozycje (szczegóły w rozmowie z 13 XII 2026):
 
 | Silnik | Plusy | Minusy |
