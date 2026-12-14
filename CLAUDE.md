@@ -14,5 +14,5 @@
 
 ## Zasady repozytorium
 - Gałąź `main`. Większe zmiany na osobnych gałęziach.
-- Duże pliki binarne tylko przez Git LFS (`.gitattributes`).
+- Duże pliki binarne tylko przez Git LFS (`.gitattributes`). Uwaga: z chmury Claude'a wysyłka LFS się nie udaje (błąd autoryzacji, 14 XII 2026) – pliki LFS wysyła Michał ze swojego komputera; małe zrzuty i wzory w `docs/` idą zwykłym Gitem.
 - Nie zmieniaj ustaleń z `docs/koncepcja.md` bez zgody Michała; nowe pomysły dopisuj jako propozycje.
