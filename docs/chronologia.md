@@ -15,7 +15,7 @@ Oznaczenia: **[pewne]** – dobrze znane daty; **[do sprawdzenia]** – pierwszy
 
 | Obiekt | Zmiana ok. 1440 | Status |
 |---|---|---|
-| Żuraw | Wcześniejszy dźwig spłonął w 1442 r.; obecna budowla wzniesiona 1442–1444. Przed pożarem – inna, starsza forma. Zależnie od roku akcji gry. | [do sprawdzenia] daty i wygląd |
+| Żuraw | Akcja po 1444 r. (decyzja Michała), więc Żuraw już po odbudowie z lat 1442–1444. Model w mapie odpowiada stanowi po odbudowie z lat 1956–1959; wg opisu w mapie pierwotna budowla z 1444 r. była ok. jedną kondygnację niższa. | [do sprawdzenia] wysokość i forma z 1444 r. |
 | Kościół Mariacki | Korpus nawowy przebudowany na halowy dopiero w latach 1484–1502. Ok. 1440 – inny układ korpusu (bazylikowy?). | [do sprawdzenia] |
 | Ratusz Głównego Miasta | Wieża podwyższona w latach 80. XV w.; ok. 1440 niższa. | [do sprawdzenia] |
 | Dwór Artusa | Pożar w 1476 r. i odbudowa; ok. 1440 – wcześniejszy budynek. | [do sprawdzenia] |

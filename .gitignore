@@ -1,0 +1,6 @@
+# Godot: pliki tymczasowe i zaimportowane (odtwarzane przy otwarciu projektu)
+godot/.godot/
+*.tmp
+# eksport roboczy
+narzedzia/eksport/export_raw.json
+narzedzia/eksport/kadr_mapa.png

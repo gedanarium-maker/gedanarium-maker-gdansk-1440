@@ -6,7 +6,7 @@ Autor koncepcji: Michał Ślubowski (Gedanarium).
 
 ## Stan
 
-Etap koncepcji. Silnik nie jest jeszcze wybrany. W repozytorium są na razie tylko dokumenty:
+Etap koncepcji i pierwszych prób. Na gałęzi `godot-test` jest test w Godocie 4.3: nieruchomy widok nabrzeża przy Żurawiu z mapy (`godot/`, opis w `godot/README.md`). Dokumenty:
 
 - [`docs/koncepcja.md`](docs/koncepcja.md): założenia gry i sprawy do decyzji;
 - [`docs/chronologia.md`](docs/chronologia.md): czym Gdańsk ok. 1440 r. różni się od mapy z ok. 1500 r.;

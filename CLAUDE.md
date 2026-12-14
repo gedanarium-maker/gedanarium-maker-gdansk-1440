@@ -8,7 +8,9 @@
 - Odróżniaj decyzje Michała od propozycji Claude'a (w dokumentach: „Decyzja Michała” / „Propozycja”).
 
 ## Projekt
-- Edukacyjna gra RPG, Gdańsk ok. 1430–1450. Etap koncepcji, silnik niewybrany.
+- Edukacyjna gra RPG, Gdańsk po 1444 r. (w ramach lat 1430–1450). Stały, nieruchomy widok izometryczny fragmentu nabrzeża przy Żurawiu. Test w Godocie 4.3 na gałęzi `godot-test` (folder `godot/`, opis w `godot/README.md`); ostateczny silnik do decyzji Michała.
+- Eksport z mapy: `narzedzia/eksport/` (README tamże). Po zmianach w mapie eksport powtarza się tymi skryptami – nie poprawiaj ręcznie plików w `godot/dane/`.
+- Zmiany wyglądu sprawdzaj zrzutem z Godota (`godot --path godot --rendering-driver opengl3 -- --zrzut=plik.png`, w chmurze przez `xvfb-run`) i porównuj z kadrem mapy.
 - Miasto pochodzi z mapy „Średniowieczny Gdańsk” (repo `gedanarium-maker/sredniowieczny-gdansk`, stan ok. 1500 r.). Nie kopiuj kodu mapy do tego repozytorium – korzystaj z wersjonowanego eksportu glTF/JSON (zob. README).
 - Różnice względem mapy prowadź w `docs/chronologia.md`, każdą z datą i źródłem albo oznaczeniem „do sprawdzenia”.
 

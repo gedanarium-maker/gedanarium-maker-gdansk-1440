@@ -1,0 +1,85 @@
+{
+ "zrodlo": "mapa „Średniowieczny Gdańsk”, eksport fragmentu (stan ok. 1500 r.)",
+ "kamera": {
+  "pozycja": [
+   1407.95264564805,
+   2020.72594216369,
+   2667.7407511092365
+  ],
+  "kwaternion": [
+   -0.2970852033083224,
+   0.18592509844818406,
+   0.059093921103525425,
+   0.934708590005942
+  ],
+  "cel": [
+   314.3436462848112,
+   0,
+   27.535072913235958
+  ],
+  "polowa_wysokosci_kadru_m": 60,
+  "proporcje": 1.8818076477404404,
+  "elewacja_st": 35.264,
+  "azymut_st": 22.5
+ },
+ "woda": {
+  "y": -1.5,
+  "x0": 122.0,
+  "z0": -164.0,
+  "x1": 445.0,
+  "z1": 224.86212158203125,
+  "kolory_liniowe": {
+   "uDeep": [
+    0.012286488353353374,
+    0.059511238155621766,
+    0.13286832154414627
+   ],
+   "uShallow": [
+    0.04373502925049377,
+    0.19461783043107173,
+    0.3515325994898463
+   ],
+   "uFoam": [
+    0.6724431569510133,
+    0.8069522576650873,
+    0.8631572134510892
+   ],
+   "uSky": [
+    0.5394794890033748,
+    0.623960391667596,
+    0.623960391667596
+   ]
+  }
+ },
+ "swiatlo": {
+  "slonce_kier_do": [
+   -675,
+   1275,
+   525
+  ],
+  "slonce_kolor": "fff6e8",
+  "slonce_moc": 2.3,
+  "polkula_niebo": "e6eeff",
+  "polkula_ziemia": "5a4a3a",
+  "polkula_moc": 0.95,
+  "toon_progi": [
+   105,
+   150,
+   190,
+   225,
+   255
+  ],
+  "tlo": "2b2520",
+  "uwaga": "mapa renderuje do bufora pośredniego: bez tonemappingu, liniowo -> sRGB"
+ },
+ "obrysy": {
+  "kolor": "1d110b",
+  "grubosc_px_przy_863": 1.4
+ },
+ "liczby": {
+  "trojkaty_budynki": 323099,
+  "trojkaty_teren": 148979,
+  "trojkaty_trawa": 707,
+  "odcinki_obrysu": 41193
+ }
+}

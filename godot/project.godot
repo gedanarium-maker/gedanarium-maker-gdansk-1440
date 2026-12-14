@@ -1,0 +1,25 @@
+; Gdańsk 1440 – projekt Godot 4.3 (test: stały widok izometryczny, fragment nabrzeża przy Żurawiu)
+config_version=5
+
+[application]
+
+config/name="Gdańsk 1440"
+config/description="Edukacyjna gra RPG w średniowiecznym Gdańsku – test widoku"
+run/main_scene="res://sceny/fragment_zuraw.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[display]
+
+window/size/viewport_width=1624
+window/size/viewport_height=863
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep_height"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+lights_and_shadows/directional_shadow/size=8192
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=2
+anti_aliasing/quality/msaa_3d=2
+textures/vram_compression/import_etc2_astc=true

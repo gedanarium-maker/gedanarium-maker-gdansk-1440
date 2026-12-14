@@ -26,3 +26,6 @@
 docs/** -filter -diff -merge text=auto
 docs/**/*.png -text
 docs/**/*.jpg -text
+
+# Dane gry z eksportu mapy – zwykły Git, nie LFS (wysyłka LFS z chmury Claude'a nie działa; plik < 50 MB)
+godot/dane/** -filter -diff -merge
